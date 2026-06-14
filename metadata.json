@@ -1,0 +1,6 @@
+{
+  "name": "سامانه کنترل پیشرفت اقدامات",
+  "description": "سامانه فول‌استک کنترل اقدامات و پیشرفت برنامه‌های سالانه در شعب مختلف کارخانه فولاد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
